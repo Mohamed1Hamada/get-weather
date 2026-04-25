@@ -17,7 +17,7 @@ class SearchView extends StatelessWidget {
           child: TextField(
             onSubmitted: (value) async {
               var getWeatherCubit = BlocProvider.of<GetWeatherCubit>(context);
-             await getWeatherCubit.getWeather(cityName: value);
+             getWeatherCubit.getWeather(cityName: value);
 
               Navigator.pop(context);
             },
